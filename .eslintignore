@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Configuration files
+*.config.js
+
+# Assets
+assets/
+
+# Test fixtures
+tests/fixtures/
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Git
+.git/

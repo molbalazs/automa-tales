@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+import {
+  describe, it, expect, beforeEach, afterEach, vi,
+} from 'vitest';
 
 describe('Theme System', () => {
   beforeEach(() => {
@@ -82,7 +84,7 @@ describe('Theme System', () => {
       const mockMatchMedia = vi.fn().mockReturnValue({
         matches: true,
         addEventListener: vi.fn(),
-        removeEventListener: vi.fn()
+        removeEventListener: vi.fn(),
       });
 
       global.matchMedia = mockMatchMedia;
@@ -95,7 +97,7 @@ describe('Theme System', () => {
       const mockMatchMedia = vi.fn().mockReturnValue({
         matches: false,
         addEventListener: vi.fn(),
-        removeEventListener: vi.fn()
+        removeEventListener: vi.fn(),
       });
 
       global.matchMedia = mockMatchMedia;
@@ -142,7 +144,7 @@ describe('Theme System', () => {
       const mockMatchMedia = vi.fn().mockReturnValue({
         matches: true, // prefers dark
         addEventListener: vi.fn(),
-        removeEventListener: vi.fn()
+        removeEventListener: vi.fn(),
       });
       global.matchMedia = mockMatchMedia;
 

@@ -157,7 +157,7 @@ export default class StoryEngine {
       currentNodeId: this.currentNodeId,
       history: this.history,
       metadata: this.metadata,
-      timestamp: Date.now()
+      timestamp: Date.now(),
     };
 
     try {

@@ -71,7 +71,6 @@ async function initializeApp() {
     } else {
       startNewStory();
     }
-
   } catch (error) {
     console.error('Failed to initialize app:', error);
     const container = document.querySelector('#story-container');
@@ -175,6 +174,7 @@ function handleBackButton() {
  * Handles restart button click
  */
 function handleRestartButton() {
+  // eslint-disable-next-line no-alert, no-restricted-globals
   const confirmed = confirm('Are you sure you want to restart the story? Your progress will be lost.');
 
   if (confirmed) {

@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+import {
+  describe, it, expect, beforeEach, afterEach, vi,
+} from 'vitest';
 import StoryEngine from '../../js/story-engine.js';
 import testStory from '../fixtures/test-story.json';
 
@@ -348,8 +350,8 @@ describe('StoryEngine', () => {
           id: 'ai-generated',
           text: 'AI generated text',
           image: 'ai-image.jpg',
-          choices: []
-        })
+          choices: [],
+        }),
       };
 
       const engineWithAI = new StoryEngine(storyData, mockAI);
@@ -359,7 +361,7 @@ describe('StoryEngine', () => {
       const currentNode = engineWithAI.getCurrentNode();
       currentNode.choices.push({
         text: 'AI path',
-        nextNode: 'ai-node'
+        nextNode: 'ai-node',
       });
 
       const result = await engineWithAI.selectChoice(2);
@@ -372,7 +374,7 @@ describe('StoryEngine', () => {
     it('should not call AI when disabled', async () => {
       const mockAI = {
         enabled: false,
-        generateNextNode: vi.fn()
+        generateNextNode: vi.fn(),
       };
 
       const engineWithAI = new StoryEngine(storyData, mockAI);

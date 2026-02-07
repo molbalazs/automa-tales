@@ -141,11 +141,11 @@ export default class StoryRenderer {
   attachEventListeners() {
     const choiceButtons = this.container.querySelectorAll('.choice-button');
 
-    choiceButtons.forEach(button => {
+    choiceButtons.forEach((button) => {
       button.addEventListener('click', (e) => {
         const choiceIndex = parseInt(e.currentTarget.dataset.choiceIndex, 10);
 
-        if (!isNaN(choiceIndex)) {
+        if (!Number.isNaN(choiceIndex)) {
           this.emit('choice-selected', choiceIndex);
         }
       });

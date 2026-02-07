@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, vi } from 'vitest';
+import {
+  describe, it, expect, beforeEach, vi,
+} from 'vitest';
 import StoryRenderer from '../../js/story-renderer.js';
 
 describe('StoryRenderer', () => {
@@ -19,6 +21,7 @@ describe('StoryRenderer', () => {
 
     it('should throw error if container not found', () => {
       expect(() => {
+        // eslint-disable-next-line no-new
         new StoryRenderer('#non-existent');
       }).toThrow('Container not found: #non-existent');
     });
@@ -39,8 +42,8 @@ describe('StoryRenderer', () => {
       image: 'test.svg',
       choices: [
         { text: 'Choice 1', nextNode: 'next1' },
-        { text: 'Choice 2', nextNode: 'next2' }
-      ]
+        { text: 'Choice 2', nextNode: 'next2' },
+      ],
     };
 
     it('should render story node', () => {
@@ -71,7 +74,7 @@ describe('StoryRenderer', () => {
     it('should render text with HTML escaping', () => {
       const nodeWithHTML = {
         ...testNode,
-        text: '<script>alert("xss")</script>'
+        text: '<script>alert("xss")</script>',
       };
 
       renderer.render(nodeWithHTML);
@@ -104,7 +107,7 @@ describe('StoryRenderer', () => {
       const node = {
         text: 'Test text',
         image: 'test.svg',
-        choices: [{ text: 'Choice', nextNode: 'next' }]
+        choices: [{ text: 'Choice', nextNode: 'next' }],
       };
 
       const html = renderer.buildNodeHTML(node);
@@ -120,7 +123,7 @@ describe('StoryRenderer', () => {
         text: 'The End',
         image: 'ending.svg',
         choices: [],
-        isEnding: true
+        isEnding: true,
       };
 
       const html = renderer.buildNodeHTML(node);
@@ -133,7 +136,7 @@ describe('StoryRenderer', () => {
       const node = {
         text: 'The End',
         image: 'ending.svg',
-        choices: []
+        choices: [],
       };
 
       const html = renderer.buildNodeHTML(node);
@@ -147,7 +150,7 @@ describe('StoryRenderer', () => {
       const choices = [
         { text: 'Go left', nextNode: 'left' },
         { text: 'Go right', nextNode: 'right' },
-        { text: 'Stay here', nextNode: 'stay' }
+        { text: 'Stay here', nextNode: 'stay' },
       ];
 
       const html = renderer.buildChoicesHTML(choices);
@@ -171,7 +174,7 @@ describe('StoryRenderer', () => {
     it('should include data attributes for each choice', () => {
       const choices = [
         { text: 'Choice 1', nextNode: 'n1' },
-        { text: 'Choice 2', nextNode: 'n2' }
+        { text: 'Choice 2', nextNode: 'n2' },
       ];
 
       const html = renderer.buildChoicesHTML(choices);
@@ -267,8 +270,8 @@ describe('StoryRenderer', () => {
         text: 'Test',
         image: 'test.svg',
         choices: [
-          { text: 'Choice 1', nextNode: 'next' }
-        ]
+          { text: 'Choice 1', nextNode: 'next' },
+        ],
       };
 
       renderer.render(node);
@@ -289,8 +292,8 @@ describe('StoryRenderer', () => {
         choices: [
           { text: 'Choice 1', nextNode: 'n1' },
           { text: 'Choice 2', nextNode: 'n2' },
-          { text: 'Choice 3', nextNode: 'n3' }
-        ]
+          { text: 'Choice 3', nextNode: 'n3' },
+        ],
       };
 
       renderer.render(node);
