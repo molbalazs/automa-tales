@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gateGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B7355;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="400" height="300" fill="url(#skyGrad)"/>
+
+  <!-- Ground -->
+  <rect x="0" y="200" width="400" height="100" fill="#90EE90"/>
+
+  <!-- Stone path -->
+  <ellipse cx="200" cy="230" rx="40" ry="15" fill="#808080" opacity="0.6"/>
+  <ellipse cx="200" cy="255" rx="35" ry="13" fill="#808080" opacity="0.6"/>
+  <ellipse cx="200" cy="280" rx="30" ry="12" fill="#808080" opacity="0.6"/>
+
+  <!-- Gate posts -->
+  <rect x="120" y="100" width="30" height="150" fill="url(#gateGrad)" rx="5"/>
+  <rect x="250" y="100" width="30" height="150" fill="url(#gateGrad)" rx="5"/>
+
+  <!-- Gate crossbars -->
+  <rect x="120" y="120" width="160" height="15" fill="url(#gateGrad)" rx="3"/>
+  <rect x="120" y="170" width="160" height="15" fill="url(#gateGrad)" rx="3"/>
+  <rect x="120" y="220" width="160" height="15" fill="url(#gateGrad)" rx="3"/>
+
+  <!-- Gate vertical bars -->
+  <rect x="165" y="100" width="10" height="150" fill="url(#gateGrad)"/>
+  <rect x="190" y="100" width="10" height="150" fill="url(#gateGrad)"/>
+  <rect x="215" y="100" width="10" height="150" fill="url(#gateGrad)"/>
+
+  <!-- Glowing vines -->
+  <path d="M 120 100 Q 140 80, 160 100 T 200 100 T 240 100 T 280 100" stroke="#32CD32" stroke-width="4" fill="none" opacity="0.8"/>
+  <path d="M 130 150 Q 150 130, 170 150 T 210 150" stroke="#32CD32" stroke-width="3" fill="none" opacity="0.8"/>
+
+  <!-- Glowing flowers on vines -->
+  <circle cx="140" cy="80" r="8" fill="#FFD700" opacity="0.9"/>
+  <circle cx="140" cy="80" r="12" fill="#FFD700" opacity="0.3"/>
+
+  <circle cx="200" cy="100" r="8" fill="#FF69B4" opacity="0.9"/>
+  <circle cx="200" cy="100" r="12" fill="#FF69B4" opacity="0.3"/>
+
+  <circle cx="260" cy="80" r="8" fill="#87CEEB" opacity="0.9"/>
+  <circle cx="260" cy="80" r="12" fill="#87CEEB" opacity="0.3"/>
+
+  <!-- Sparkles -->
+  <text x="150" y="70" font-size="16" fill="#FFD700">✨</text>
+  <text x="220" y="90" font-size="16" fill="#FFD700">✨</text>
+  <text x="180" y="140" font-size="16" fill="#FFD700">✨</text>
+
+  <!-- Bushes on sides -->
+  <ellipse cx="60" cy="220" rx="50" ry="40" fill="#228B22" opacity="0.8"/>
+  <ellipse cx="340" cy="220" rx="50" ry="40" fill="#228B22" opacity="0.8"/>
+
+  <!-- Flowers on bushes -->
+  <circle cx="50" cy="210" r="6" fill="#FF69B4"/>
+  <circle cx="70" cy="205" r="6" fill="#FFD700"/>
+  <circle cx="330" cy="210" r="6" fill="#87CEEB"/>
+  <circle cx="350" cy="205" r="6" fill="#FF69B4"/>
+</svg>

@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "title": "The Magic Garden Adventure",
+    "author": "Automa Tales",
+    "version": "1.0",
+    "description": "A magical adventure through an enchanted garden"
+  },
+  "startNode": "intro",
+  "nodes": {
+    "intro": {
+      "id": "intro",
+      "text": "You discover a hidden gate covered in glowing vines. Beyond it, you see a beautiful garden filled with sparkling flowers and friendly creatures.",
+      "image": "garden-gate.svg",
+      "choices": [
+        {
+          "text": "Step through the gate bravely",
+          "nextNode": "enter-garden"
+        },
+        {
+          "text": "Call out to see if anyone is there",
+          "nextNode": "call-out"
+        },
+        {
+          "text": "Look around for another entrance",
+          "nextNode": "find-path"
+        }
+      ]
+    },
+    "enter-garden": {
+      "id": "enter-garden",
+      "text": "As you step through the gate, a tiny fairy appears! She smiles and offers to show you the magical fountain or the singing trees.",
+      "image": "fairy-friend.svg",
+      "choices": [
+        {
+          "text": "Visit the magical fountain",
+          "nextNode": "fountain"
+        },
+        {
+          "text": "Explore the singing trees",
+          "nextNode": "singing-trees"
+        }
+      ]
+    },
+    "call-out": {
+      "id": "call-out",
+      "text": "A friendly rabbit hops up to you! It waves its paw and shows you a golden key, then points to a treasure chest in the distance.",
+      "image": "friendly-rabbit.svg",
+      "choices": [
+        {
+          "text": "Follow the rabbit to the treasure",
+          "nextNode": "treasure-path"
+        },
+        {
+          "text": "Thank the rabbit and explore alone",
+          "nextNode": "explore-alone"
+        }
+      ]
+    },
+    "find-path": {
+      "id": "find-path",
+      "text": "You walk around the wall and find a tunnel made of rainbow flowers. It smells wonderful and glows softly.",
+      "image": "rainbow-tunnel.svg",
+      "choices": [
+        {
+          "text": "Walk through the rainbow tunnel",
+          "nextNode": "tunnel-end"
+        },
+        {
+          "text": "Go back to the main gate",
+          "nextNode": "intro"
+        }
+      ]
+    },
+    "fountain": {
+      "id": "fountain",
+      "text": "The magical fountain sparkles with colors you've never seen before! A wish-granting fish jumps out and offers to grant you one wish.",
+      "image": "magic-fountain.svg",
+      "choices": [
+        {
+          "text": "Wish to talk to animals",
+          "nextNode": "talk-to-animals"
+        },
+        {
+          "text": "Wish to make flowers bloom",
+          "nextNode": "flower-power"
+        },
+        {
+          "text": "Wish for everyone to be happy",
+          "nextNode": "happy-ending"
+        }
+      ]
+    },
+    "singing-trees": {
+      "id": "singing-trees",
+      "text": "The trees sing the most beautiful melody! Birds join in, and soon the whole forest is singing with you. You feel so happy!",
+      "image": "singing-trees.svg",
+      "choices": [
+        {
+          "text": "Sing along with the trees",
+          "nextNode": "sing-together"
+        },
+        {
+          "text": "Listen and enjoy the music",
+          "nextNode": "peaceful-ending"
+        }
+      ]
+    },
+    "treasure-path": {
+      "id": "treasure-path",
+      "text": "The rabbit leads you to a beautiful chest. Inside, you find not gold, but seeds that grow into instant rainbow flowers!",
+      "image": "treasure-chest.svg",
+      "choices": [
+        {
+          "text": "Plant the seeds everywhere",
+          "nextNode": "flower-power"
+        },
+        {
+          "text": "Share the seeds with friends",
+          "nextNode": "sharing-ending"
+        }
+      ]
+    },
+    "explore-alone": {
+      "id": "explore-alone",
+      "text": "You wander through the garden and discover a cozy reading nook with books about magical adventures. Each book seems to glow!",
+      "image": "reading-nook.svg",
+      "choices": [
+        {
+          "text": "Read one of the magical books",
+          "nextNode": "book-adventure"
+        },
+        {
+          "text": "Take a book and continue exploring",
+          "nextNode": "continue-explore"
+        }
+      ]
+    },
+    "tunnel-end": {
+      "id": "tunnel-end",
+      "text": "The tunnel leads you to a beautiful meadow where butterflies dance in the sunshine. You feel peaceful and happy here.",
+      "image": "butterfly-meadow.svg",
+      "choices": [
+        {
+          "text": "Play with the butterflies",
+          "nextNode": "butterfly-friend"
+        },
+        {
+          "text": "Rest in the soft grass",
+          "nextNode": "peaceful-ending"
+        }
+      ]
+    },
+    "talk-to-animals": {
+      "id": "talk-to-animals",
+      "text": "Now you can understand what all the animals are saying! They all want to be your friend and share their favorite places with you.",
+      "image": "animal-friends.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "flower-power": {
+      "id": "flower-power",
+      "text": "Everywhere you go, beautiful flowers bloom! The whole garden becomes even more magical, and everyone thanks you for making it so beautiful.",
+      "image": "blooming-garden.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "happy-ending": {
+      "id": "happy-ending",
+      "text": "Your wish spreads joy throughout the entire garden! Everyone is smiling and laughing, and they thank you for your kind heart. The End!",
+      "image": "happy-celebration.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "sing-together": {
+      "id": "sing-together",
+      "text": "Your voice blends perfectly with the trees! The fairy returns and gives you a magical bell that will always remind you of this beautiful song.",
+      "image": "singing-together.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "peaceful-ending": {
+      "id": "peaceful-ending",
+      "text": "You feel calm and happy. The garden has given you the gift of peace, and you know you can return here whenever you need comfort. The End!",
+      "image": "peaceful-scene.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "sharing-ending": {
+      "id": "sharing-ending",
+      "text": "You share the magical seeds with everyone in the garden. Soon, rainbow flowers bloom everywhere, and everyone is so happy! You made many new friends. The End!",
+      "image": "sharing-joy.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "book-adventure": {
+      "id": "book-adventure",
+      "text": "As you read the book, its magic pulls you into a new adventure! You become the hero of your very own story. The End... or is it just the beginning?",
+      "image": "book-magic.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "continue-explore": {
+      "id": "continue-explore",
+      "text": "With your magical book in hand, you continue exploring. Every page you turn reveals new wonders in the garden. Your adventure never ends! The End!",
+      "image": "endless-adventure.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "butterfly-friend": {
+      "id": "butterfly-friend",
+      "text": "A beautiful butterfly lands on your hand. It teaches you how to dance in the sunshine, and you become friends forever. The End!",
+      "image": "butterfly-dance.svg",
+      "choices": [],
+      "isEnding": true
+    }
+  }
+}

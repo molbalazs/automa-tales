@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "title": "Test Story",
+    "author": "Test Author",
+    "version": "1.0"
+  },
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "id": "start",
+      "text": "This is the start of the test story.",
+      "image": "test-start.svg",
+      "choices": [
+        {
+          "text": "Go left",
+          "nextNode": "left"
+        },
+        {
+          "text": "Go right",
+          "nextNode": "right"
+        }
+      ]
+    },
+    "left": {
+      "id": "left",
+      "text": "You went left and found a treasure!",
+      "image": "test-left.svg",
+      "choices": [
+        {
+          "text": "Take the treasure",
+          "nextNode": "ending-good"
+        },
+        {
+          "text": "Leave it",
+          "nextNode": "ending-neutral"
+        }
+      ]
+    },
+    "right": {
+      "id": "right",
+      "text": "You went right and encountered a dragon!",
+      "image": "test-right.svg",
+      "choices": [
+        {
+          "text": "Fight",
+          "nextNode": "ending-bad"
+        },
+        {
+          "text": "Run away",
+          "nextNode": "start"
+        }
+      ]
+    },
+    "ending-good": {
+      "id": "ending-good",
+      "text": "You won the treasure! The End.",
+      "image": "test-ending-good.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "ending-neutral": {
+      "id": "ending-neutral",
+      "text": "You left empty handed. The End.",
+      "image": "test-ending-neutral.svg",
+      "choices": [],
+      "isEnding": true
+    },
+    "ending-bad": {
+      "id": "ending-bad",
+      "text": "The dragon defeated you. The End.",
+      "image": "test-ending-bad.svg",
+      "choices": [],
+      "isEnding": true
+    }
+  }
+}

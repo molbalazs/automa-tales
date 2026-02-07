@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4682B4;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="magicGlow">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Sky gradient -->
+  <rect width="400" height="300" fill="#E0F6FF"/>
+
+  <!-- Ground -->
+  <rect x="0" y="220" width="400" height="80" fill="#90EE90"/>
+
+  <!-- Fountain base -->
+  <ellipse cx="200" cy="240" rx="120" ry="40" fill="#808080"/>
+  <rect x="80" y="200" width="240" height="40" fill="#A9A9A9"/>
+  <ellipse cx="200" cy="200" rx="120" ry="30" fill="#C0C0C0"/>
+
+  <!-- Water in fountain -->
+  <ellipse cx="200" cy="202" rx="110" ry="25" fill="url(#waterGrad)" opacity="0.7"/>
+
+  <!-- Fountain pillar -->
+  <rect x="180" y="140" width="40" height="60" fill="#C0C0C0"/>
+  <rect x="175" y="135" width="50" height="10" fill="#D3D3D3"/>
+
+  <!-- Water streams -->
+  <path d="M 200 135 Q 180 120, 170 150" stroke="url(#waterGrad)" stroke-width="4" fill="none" opacity="0.6"/>
+  <path d="M 200 135 Q 190 115, 185 145" stroke="url(#waterGrad)" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M 200 135 Q 210 115, 215 145" stroke="url(#waterGrad)" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M 200 135 Q 220 120, 230 150" stroke="url(#waterGrad)" stroke-width="4" fill="none" opacity="0.6"/>
+
+  <!-- Water droplets -->
+  <circle cx="170" cy="155" r="3" fill="#87CEEB" opacity="0.8"/>
+  <circle cx="180" cy="150" r="2" fill="#87CEEB" opacity="0.8"/>
+  <circle cx="220" cy="150" r="2" fill="#87CEEB" opacity="0.8"/>
+  <circle cx="230" cy="155" r="3" fill="#87CEEB" opacity="0.8"/>
+
+  <!-- Magic glow around fountain -->
+  <circle cx="200" cy="170" r="100" fill="url(#magicGlow)"/>
+
+  <!-- Rainbow colors emanating from water -->
+  <circle cx="200" cy="200" r="90" fill="#FF0000" opacity="0.1"/>
+  <circle cx="200" cy="200" r="75" fill="#FF7F00" opacity="0.1"/>
+  <circle cx="200" cy="200" r="60" fill="#FFFF00" opacity="0.1"/>
+  <circle cx="200" cy="200" r="45" fill="#00FF00" opacity="0.1"/>
+  <circle cx="200" cy="200" r="30" fill="#0000FF" opacity="0.1"/>
+  <circle cx="200" cy="200" r="15" fill="#8B00FF" opacity="0.1"/>
+
+  <!-- Magical wish fish jumping -->
+  <ellipse cx="200" cy="100" rx="30" ry="15" fill="#FFD700" transform="rotate(-20 200 100)"/>
+  <circle cx="206" cy="98" r="2" fill="#000"/>
+  <path d="M 180 105 L 170 100 L 180 95" fill="#FFD700"/>
+
+  <!-- Fish sparkles -->
+  <text x="220" y="95" font-size="24" fill="#FFD700">✨</text>
+  <text x="170" y="110" font-size="20" fill="#FFD700">⭐</text>
+
+  <!-- Sparkles around fountain -->
+  <text x="140" y="180" font-size="20" fill="#FFD700">✨</text>
+  <text x="250" y="175" font-size="24" fill="#FF69B4">⭐</text>
+  <text x="160" y="140" font-size="18" fill="#87CEEB">✨</text>
+  <text x="235" y="145" font-size="18" fill="#FFD700">⭐</text>
+  <text x="190" y="230" font-size="16" fill="#FF69B4">✨</text>
+
+  <!-- Garden flowers around -->
+  <circle cx="60" cy="260" r="8" fill="#FF69B4"/>
+  <circle cx="90" cy="255" r="8" fill="#FFD700"/>
+  <circle cx="310" cy="258" r="8" fill="#87CEEB"/>
+  <circle cx="340" cy="262" r="8" fill="#FF69B4"/>
+</svg>

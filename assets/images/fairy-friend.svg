@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glowGrad">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#FFD700;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="400" height="300" fill="url(#skyBg)"/>
+
+  <!-- Garden background -->
+  <rect x="0" y="220" width="400" height="80" fill="#90EE90"/>
+
+  <!-- Flowers in background -->
+  <circle cx="50" cy="260" r="10" fill="#FF69B4"/>
+  <circle cx="80" cy="255" r="8" fill="#FFD700"/>
+  <circle cx="320" cy="258" r="10" fill="#87CEEB"/>
+  <circle cx="350" cy="262" r="8" fill="#FF69B4"/>
+
+  <!-- Fairy glow -->
+  <circle cx="200" cy="150" r="80" fill="url(#glowGrad)"/>
+
+  <!-- Fairy body (simple representation) -->
+  <circle cx="200" cy="140" r="25" fill="#FFE4E1"/>
+  <circle cx="200" cy="180" r="20" fill="#FFB6C1"/>
+
+  <!-- Fairy wings -->
+  <ellipse cx="175" cy="150" rx="30" ry="45" fill="#E0F6FF" opacity="0.7" transform="rotate(-20 175 150)"/>
+  <ellipse cx="225" cy="150" rx="30" ry="45" fill="#E0F6FF" opacity="0.7" transform="rotate(20 225 150)"/>
+
+  <!-- Wing details -->
+  <ellipse cx="175" cy="150" rx="25" ry="38" fill="#87CEEB" opacity="0.3" transform="rotate(-20 175 150)"/>
+  <ellipse cx="225" cy="150" rx="25" ry="38" fill="#87CEEB" opacity="0.3" transform="rotate(20 225 150)"/>
+
+  <!-- Fairy face -->
+  <circle cx="193" cy="135" r="3" fill="#000"/>
+  <circle cx="207" cy="135" r="3" fill="#000"/>
+  <path d="M 195 145 Q 200 148, 205 145" stroke="#000" stroke-width="2" fill="none"/>
+
+  <!-- Fairy hair -->
+  <ellipse cx="200" cy="120" rx="28" ry="20" fill="#FFD700"/>
+
+  <!-- Crown -->
+  <polygon points="200,105 195,115 205,115" fill="#FFD700"/>
+
+  <!-- Wand -->
+  <line x1="220" y1="160" x2="260" y2="120" stroke="#8B7355" stroke-width="3"/>
+  <polygon points="260,120 255,115 265,115 263,125 257,125" fill="#FFD700"/>
+
+  <!-- Wand sparkles -->
+  <text x="265" y="115" font-size="20" fill="#FFD700">✨</text>
+  <text x="250" y="130" font-size="16" fill="#FFD700">⭐</text>
+  <text x="270" y="130" font-size="14" fill="#FFD700">✨</text>
+
+  <!-- Sparkles around fairy -->
+  <text x="150" y="130" font-size="24" fill="#FFD700">✨</text>
+  <text x="240" y="140" font-size="20" fill="#FFD700">⭐</text>
+  <text x="170" y="180" font-size="18" fill="#FFD700">✨</text>
+  <text x="230" y="190" font-size="18" fill="#FFD700">⭐</text>
+
+  <!-- Grass details -->
+  <path d="M 20 240 L 25 260" stroke="#228B22" stroke-width="2"/>
+  <path d="M 30 245 L 35 265" stroke="#228B22" stroke-width="2"/>
+  <path d="M 370 242 L 375 262" stroke="#228B22" stroke-width="2"/>
+  <path d="M 380 247 L 385 267" stroke="#228B22" stroke-width="2"/>
+</svg>

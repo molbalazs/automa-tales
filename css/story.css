@@ -1,0 +1,260 @@
+/**
+ * Story CSS - Apple-Inspired Layout
+ * Text on top/left, image on bottom/right
+ * Clean, minimal, responsive design
+ */
+
+/* ============================================
+   Story Page Layout
+   ============================================ */
+
+.story-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: var(--spacing-8);
+  max-width: 1000px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* Desktop layout: text left, image right */
+.story-text-container {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+  padding-right: var(--spacing-4);
+}
+
+.story-image-container {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.choices-container {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin-top: var(--spacing-4);
+}
+
+/* ============================================
+   Story Text
+   ============================================ */
+
+.story-text {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-2xl);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-regular);
+  margin: 0;
+}
+
+/* ============================================
+   Story Image
+   ============================================ */
+
+.story-image-container {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-separator);
+}
+
+.story-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.story-image[src*="placeholder"],
+.story-image[src$=".svg"] {
+  object-fit: contain;
+  padding: var(--spacing-4);
+}
+
+/* ============================================
+   Choices
+   ============================================ */
+
+.choices-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+  width: 100%;
+}
+
+.choice-button {
+  padding: var(--spacing-4) var(--spacing-5);
+  background-color: var(--color-accent);
+  color: #ffffff;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-md);
+  text-align: left;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+  border: none;
+  cursor: pointer;
+}
+
+.choice-button:hover {
+  background-color: var(--color-accent-hover);
+}
+
+.choice-button:active {
+  transform: scale(0.98);
+}
+
+/* Multiple choice styling - all same color for cleaner Apple look */
+.choice-button:nth-child(1),
+.choice-button:nth-child(2),
+.choice-button:nth-child(3) {
+  background-color: var(--color-accent);
+}
+
+.choice-button:nth-child(1):hover,
+.choice-button:nth-child(2):hover,
+.choice-button:nth-child(3):hover {
+  background-color: var(--color-accent-hover);
+}
+
+/* ============================================
+   Ending Screen
+   ============================================ */
+
+.ending-container {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--spacing-8) 0;
+}
+
+.ending-message {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-semibold);
+  font-family: var(--font-family-display);
+  color: var(--color-text-primary);
+  margin: var(--spacing-6) 0;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+/* Tablet (1024px and below) - Stack text and image */
+@media (max-width: 1024px) {
+  .story-page {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    gap: var(--spacing-6);
+  }
+
+  .story-text-container {
+    grid-column: 1;
+    grid-row: 1;
+    padding-right: 0;
+  }
+
+  .story-image-container {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .choices-container {
+    grid-column: 1;
+    grid-row: 3;
+    margin-top: 0;
+  }
+}
+
+/* Mobile (768px and below) */
+@media (max-width: 768px) {
+  .story-page {
+    gap: var(--spacing-5);
+  }
+
+  .story-text-container {
+    gap: var(--spacing-4);
+  }
+
+  .story-text {
+    font-size: var(--font-size-xl);
+  }
+
+  .story-image-container {
+    aspect-ratio: 1 / 1;
+  }
+
+  .choice-button {
+    padding: var(--spacing-3) var(--spacing-4);
+    font-size: var(--font-size-base);
+  }
+
+  .ending-message {
+    font-size: var(--font-size-2xl);
+  }
+}
+
+/* Small mobile (480px and below) */
+@media (max-width: 480px) {
+  .story-page {
+    gap: var(--spacing-4);
+  }
+
+  .story-text {
+    font-size: var(--font-size-lg);
+  }
+
+  .choices-container {
+    gap: var(--spacing-2);
+  }
+
+  .choice-button {
+    padding: var(--spacing-3);
+  }
+
+  .ending-message {
+    font-size: var(--font-size-xl);
+  }
+}
+
+/* ============================================
+   Touch Device Optimizations
+   ============================================ */
+
+@media (hover: none) and (pointer: coarse) {
+  .choice-button {
+    min-height: 48px;
+  }
+
+  .choice-button:hover {
+    background-color: var(--color-accent);
+  }
+
+  .choice-button:active {
+    background-color: var(--color-accent-hover);
+  }
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+
+@media print {
+  .choices-container,
+  .ending-container {
+    page-break-before: always;
+  }
+
+  .story-page {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image-container {
+    border: 1px solid var(--color-border);
+  }
+}
